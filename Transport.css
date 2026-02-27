@@ -1,0 +1,101 @@
+/* Base styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Header styles */
+.header {
+    background-color: #26aacf; /* Green */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.header h1 {
+    font-size: 2em;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+}
+
+.header p {
+    font-size: 1.2em;
+}
+
+/* Main content styles */
+.main-content {
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+/* Transporter card styles */
+.transporter-card {
+    background-color: #fff;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease; /* For hover effect */
+    display: flex; /* Arrange elements vertically */
+    flex-direction: column; /* Stack elements on top */
+    align-items: center; /* Center elements horizontally */
+    text-align: center; /* Center text if image is not set */
+    border: 2px solid #eee; /* Light border */
+}
+
+.transporter-card img {
+    width: 150px;
+    height: 100px; /* Adjust image size as needed */
+    object-fit: cover; /* Maintain aspect ratio and crop if necessary */
+    margin-bottom: 10px;
+    border-radius: 5px; /* Rounded corners for image */
+}
+
+.transporter-card h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #2ec7cc; /* Green */
+}
+
+.transporter-card p {
+    margin-bottom: 5px;
+}
+
+.transporter-card:hover {
+    transform: translateY(-5px); /* Slight lift on hover */
+    border-color: #39b7be; /* Green border on hover */
+}
+
+/* More transporters button */
+.more-transporters {
+    display: block;
+    background-color: #a4dabb; /* Green */
+    color: white;
+    padding: 10px 20px;
+    margin: 20px auto;
+    text-align: center;
+    border-radius: 5px;
+    cursor: pointer; /* Indicate clickable button */
+    transition: background-color 0.2s ease;
+}
+
+.more-transporters:hover {
+    background-color: #78c99a; /* Darker green on hover */
+}
+
+/* Footer styles */
+.footer {
+    background-color: #f5f5f5;
+    padding: 10px;
+    text-align: center;
+}
